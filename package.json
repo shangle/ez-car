@@ -1,0 +1,37 @@
+{
+  "name": "ez-car",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Deterministic procedural 3D vehicle generator in TypeScript and Three.js",
+  "main": "./dist/lib/ez-car.js",
+  "module": "./dist/lib/ez-car.js",
+  "types": "./dist/lib/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/lib/index.d.ts",
+      "import": "./dist/lib/ez-car.js"
+    }
+  },
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "build:lib": "vite build --config vite.lib.config.ts",
+    "build:app": "vite build --config vite.app.config.ts",
+    "capture": "node scripts/capture.mjs"
+  },
+  "dependencies": {
+    "three": "^0.180.0",
+    "tweakpane": "^4.0.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.18.0",
+    "@types/three": "^0.180.0",
+    "playwright-core": "^1.56.0",
+    "typescript": "^5.9.2",
+    "vite": "^7.1.7",
+    "vite-plugin-dts": "^4.5.4",
+    "vitest": "^3.2.4"
+  }
+}
